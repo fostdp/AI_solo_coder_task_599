@@ -1,0 +1,14 @@
+node_modules
+dist
+.git
+.gitignore
+*.md
+.vscode
+.idea
+*.log
+npm-debug.log*
+data
+*.db
+*.db-shm
+*.db-wal
+.trae
